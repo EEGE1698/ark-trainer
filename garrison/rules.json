@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "name": "popup",
+      "priority": 1000,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "shop",
+      "priority": 300,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "battle",
+      "priority": 290,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "choose_squad",
+      "priority": 280,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "choose_strategy",
+      "priority": 270,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "round_result",
+      "priority": 260,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    },
+    {
+      "name": "game_over",
+      "priority": 250,
+      "logic": "any",
+      "templates": [],
+      "texts": []
+    }
+  ]
+}

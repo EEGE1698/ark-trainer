@@ -1,0 +1,6 @@
+{
+  "forbidden_text": ["源石", "購買", "確認支付"],
+  "ocr_roi": null,
+  "ocr_score": 0.60,
+  "templates": []
+}

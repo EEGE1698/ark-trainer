@@ -1,0 +1,13 @@
+{
+  "basic": {
+    "round_roi": null,
+    "funds_roi": null,
+    "life_roi": null,
+    "level_roi": null,
+    "refresh_cost_roi": null,
+    "upgrade_cost_roi": null
+  },
+  "shop_slots": [],
+  "bench": [],
+  "field": []
+}

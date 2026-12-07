@@ -1,0 +1,16 @@
+{
+  "example": {
+    "width": 3,
+    "height": 3,
+    "view": [
+      [0.0, 0.0, 10.0],
+      [0.0, 0.0, 10.0]
+    ],
+    "side_camera": false,
+    "tiles": [
+      [{"heightType": 0}, {"heightType": 0}, {"heightType": 0}],
+      [{"heightType": 0}, {"heightType": 0}, {"heightType": 0}],
+      [{"heightType": 0}, {"heightType": 0}, {"heightType": 0}]
+    ]
+  }
+}
